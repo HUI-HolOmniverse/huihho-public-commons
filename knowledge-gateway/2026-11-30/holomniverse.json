@@ -1,0 +1,266 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-11-30",
+  "status": "PUBLIC_DISCOVERY_SEED_NOT_CANON_OR_DEPLOYMENT_PROOF",
+  "languages": [
+    "en",
+    "pt-BR"
+  ],
+  "purpose": "For Everyone, Forever",
+  "website": "https://huihho.com/",
+  "commons": "https://github.com/HUI-HolOmniverse/huihho-public-commons",
+  "initiative_scope": "Illustrative and evolving, not exhaustive; dependencies are proposed relationships, not confirmed operational integrations.",
+  "capitals": [
+    "financial",
+    "natural",
+    "human",
+    "social",
+    "cultural",
+    "intellectual",
+    "spiritual"
+  ],
+  "principles": [
+    "voluntary participation and exit",
+    "independent sovereignty",
+    "transparent evidence and provenance",
+    "rights and consent",
+    "distributed accountability",
+    "correctability and independent critique",
+    "regenerative benefit without guaranteed returns"
+  ],
+  "initiatives": [
+    {
+      "id": "HUI",
+      "name": "Humanity United International",
+      "purpose": "Immaterial, open meta-architecture for mutually enabling development",
+      "state": "FOUNDING_INTENT",
+      "proposed_links": []
+    },
+    {
+      "id": "ABUNDANCE",
+      "name": "Abundance Program",
+      "purpose": "Lived expression of the architecture; regenerative, mutually reinforcing pathways",
+      "state": "FOUNDING_INTENT",
+      "proposed_links": [
+        "HUI"
+      ]
+    },
+    {
+      "id": "ICEBERG",
+      "name": "International Convergence of Ecosystems Giving Birth to an Era of Regenerative Growth",
+      "purpose": "First convergence and activation event",
+      "state": "PROPOSED_CONVERGENCE",
+      "proposed_links": [
+        "HUI",
+        "ABUNDANCE"
+      ]
+    },
+    {
+      "id": "QCORE",
+      "name": "QCORE",
+      "purpose": "Distributed coherence, deliberation and accountable interoperability",
+      "state": "DESIGN",
+      "proposed_links": [
+        "HUI"
+      ]
+    },
+    {
+      "id": "AURORA",
+      "name": "AURORA OS",
+      "purpose": "Digital participation and interoperability architecture",
+      "state": "DEVELOPMENT_CONCEPT",
+      "proposed_links": [
+        "QCORE"
+      ]
+    },
+    {
+      "id": "HOLOPEDIA",
+      "name": "Holopedia",
+      "purpose": "Knowledge and architecture documentation",
+      "state": "DEVELOPMENT_CONCEPT",
+      "proposed_links": [
+        "HUI"
+      ]
+    },
+    {
+      "id": "CIESSM",
+      "name": "Civilizational Intelligence Engine and Systemic Solutions Meshwork",
+      "purpose": "Interdisciplinary discovery, evidence and solution coordination",
+      "state": "DEVELOPMENT_CONCEPT",
+      "proposed_links": [
+        "QCORE",
+        "HOLOPEDIA"
+      ]
+    },
+    {
+      "id": "AGORAS",
+      "name": "Agoras",
+      "purpose": "Deliberation, commitments and collective decisions",
+      "state": "DEVELOPMENT_CONCEPT",
+      "proposed_links": [
+        "QCORE",
+        "AURORA"
+      ]
+    },
+    {
+      "id": "HOLOPOLY",
+      "name": "Holopoly Game",
+      "purpose": "Life–game–book participation and constructive choices",
+      "state": "DEVELOPMENT_CONCEPT",
+      "proposed_links": [
+        "AURORA",
+        "AGORAS",
+        "HOLOPEDIA"
+      ]
+    },
+    {
+      "id": "FLOWWELL",
+      "name": "FlowWell",
+      "purpose": "Transparent exchange and circulation of opportunities and value",
+      "state": "DESIGN",
+      "proposed_links": [
+        "AGORAS"
+      ]
+    },
+    {
+      "id": "OLVEP",
+      "name": "Omni-Layered Value Exchange Platform",
+      "purpose": "Plural value exchange and contribution records",
+      "state": "DESIGN",
+      "proposed_links": [
+        "FLOWWELL"
+      ]
+    },
+    {
+      "id": "MYGOODNESS",
+      "name": "My Goodness",
+      "purpose": "Marketplace and responsible demand coordination",
+      "state": "DESIGN",
+      "proposed_links": [
+        "FLOWWELL",
+        "OLVEP"
+      ]
+    },
+    {
+      "id": "IAF",
+      "name": "Infinite Abundance Fund",
+      "purpose": "Concept for distinct capital-support pathways, subject to legal and financial review",
+      "state": "DESIGN_NOT_OPERATING_CLAIM",
+      "proposed_links": []
+    },
+    {
+      "id": "AIM",
+      "name": "Academy for Interdisciplinary Mastery",
+      "purpose": "Learning through interdisciplinary practical contributions",
+      "state": "DEVELOPMENT_CONCEPT",
+      "proposed_links": [
+        "HOLOPEDIA"
+      ]
+    },
+    {
+      "id": "FOUNDERS",
+      "name": "The Founders",
+      "purpose": "Cultural storytelling and constructive participation",
+      "state": "DEVELOPMENT_CONCEPT",
+      "proposed_links": [
+        "HOLOPEDIA"
+      ]
+    },
+    {
+      "id": "WWW-AURORA",
+      "name": "Worldwide Awakening Wave Aurora",
+      "purpose": "Invitation to awareness and constructive agency",
+      "state": "DEVELOPMENT_CONCEPT",
+      "proposed_links": [
+        "FOUNDERS"
+      ]
+    },
+    {
+      "id": "NEXTTECH",
+      "name": "Next-Tech Solutions Group",
+      "purpose": "Potential interoperability across regenerative technology families",
+      "state": "DEVELOPMENT_CONCEPT",
+      "proposed_links": [
+        "CIESSM"
+      ]
+    },
+    {
+      "id": "HOLOPOLIS",
+      "name": "Holopolis Network",
+      "purpose": "Human settlements and regenerative territorial development",
+      "state": "DESIGN",
+      "proposed_links": [
+        "NEXTTECH",
+        "AIM"
+      ]
+    },
+    {
+      "id": "RITA",
+      "name": "RITAs",
+      "purpose": "Industrial and technological areas for integrated development",
+      "state": "DESIGN",
+      "proposed_links": [
+        "NEXTTECH",
+        "HOLOPOLIS"
+      ]
+    },
+    {
+      "id": "WTV",
+      "name": "World and Regional Trade Villages",
+      "purpose": "Trade, learning, convergence and logistics hubs",
+      "state": "DESIGN",
+      "proposed_links": [
+        "MYGOODNESS",
+        "HOLOPOLIS"
+      ]
+    },
+    {
+      "id": "OCEANSTAR",
+      "name": "Ocean Star System",
+      "purpose": "Oceanic research, habitation and industrial convergence concept",
+      "state": "ENGINEERING_CONCEPT",
+      "proposed_links": [
+        "NEXTTECH",
+        "RITA",
+        "WTV"
+      ]
+    },
+    {
+      "id": "STRATOFORGE",
+      "name": "Stratoforge and space-related concepts",
+      "purpose": "Potential ocean-space technology exchange; engineering validation required",
+      "state": "ENGINEERING_CONCEPT",
+      "proposed_links": [
+        "OCEANSTAR",
+        "NEXTTECH"
+      ]
+    }
+  ],
+  "entry_points": [
+    {
+      "role": "researcher or AI-assisted contributor",
+      "action": "Review claims, sources and proposed dependencies; offer a reproducible correction or experiment."
+    },
+    {
+      "role": "enterprise or technology developer",
+      "action": "Propose a bounded interoperability or demonstration problem."
+    },
+    {
+      "role": "territory or community",
+      "action": "Identify a locally chosen need, capacity, consent and outcome."
+    },
+    {
+      "role": "capital or institutional partner",
+      "action": "Explore a specific accountable project; no investment offer or commitment is implied."
+    }
+  ],
+  "contribution": {
+    "issue": "https://github.com/HUI-HolOmniverse/huihho-public-commons/issues/5",
+    "rules": [
+      "CONTRIBUTING.md",
+      "GOVERNANCE_BOUNDARY.md",
+      "SECURITY.md"
+    ],
+    "limitations": "No private data, protected IP, restricted partner terms, securities offers or confidential source documents. Public contribution is not canon, authority or ownership."
+  }
+}
